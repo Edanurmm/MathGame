@@ -87,5 +87,5 @@ Assets/
 
 ## 👩‍💻 Geliştirici
 
-**Edanur** — Bilgisayar Mühendisliği öğrencisi  
-Ders projesi olarak geliştirilmiştir.
+**Edanur** —  
+Unity çalışma projesi olarak geliştirilmiştir.
