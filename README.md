@@ -2,9 +2,7 @@
 
 Çocuklar için Unity ile geliştirilmiş 3D eğitici matematik oyunu. Oyuncu karakteri parkta dolaşarak yeşil ve kırmızı elmalar toplar; hedef, verilen matematik sorusunun doğru cevabını bulmaktır.
 
-<!-- Buraya oyun GIF'i ekle -->
-<!-- ![Oyun Görüntüsü](docs/gameplay.gif) -->
-
+![Oyun Görüntüsü](docs/gameplay.gif)
 ---
 
 ## 🎮 Oynanış
